@@ -20,7 +20,7 @@ Dernière mise-à-jour le : [YYY-MM-DD].
 
 # INFORMATIONS METHODOLOGIQUES
 
-## Conditions environnementales / experimentales : 
+## Contexte : 
 
 ## Description des sources et méthodes utilisées pour collecter et générer les données :
 <Si applicable, décrire les standards, les informations de calibration, les instruments utilisés, etc.>
